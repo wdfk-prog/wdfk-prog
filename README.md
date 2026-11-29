@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Nov 29 - [Ruckig 三阶速度轨迹求解：VelocityThirdOrderStep1 最短时间与不可行区间解析](https://blog.csdn.net/qq_39665253/article/details/171599469)
+- Nov 29 - [Wi-Fi Direct 真机实践：GO 不知道 Client MAC，如何通过 WPS PIN 允许设备加入？](https://blog.csdn.net/qq_39665253/article/details/171594651)
+- Nov 28 - [S 型加减速算法解析：从 Jerk 积分到 Ruckig 七阶段轨迹校验](https://blog.csdn.net/qq_39665253/article/details/171554575)
 - Nov 20 - [Linux 共享内存（二）：从 shm_open 到缺页异常，内核如何让两个进程访问同一份数据](https://blog.csdn.net/qq_39665253/article/details/171108457)
 - Nov 20 - [Linux 共享内存（一）：从 Boost.Interprocess 的内存映射到进程状态恢复](https://blog.csdn.net/qq_39665253/article/details/171105389)
-- Nov 16 - [RT-Thread 红外框架 IF 重构：从单设备 NEC 解码到多实例收发，原理、优化与使用指南](https://blog.csdn.net/qq_39665253/article/details/170818520)
-- Nov 15 - [RT-Thread WS2812B 软件包完成重构：多灯带、动态灯效与更灵活的 SPI 驱动](https://blog.csdn.net/qq_39665253/article/details/170816101)
-- Nov 15 - [RT-Thread CAN 框架正在重构：为什么要改、相比旧版好在哪里，以及邀请社区一起验证](https://blog.csdn.net/qq_39665253/article/details/170815813)
 <!-- feed end -->
 
 </td></tr>
