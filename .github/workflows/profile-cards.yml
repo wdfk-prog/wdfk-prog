@@ -28,12 +28,14 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&hide_title=true&hide_border=true&show_icons=true&theme=transparent
           path: assets/profile-cards/stats.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
       - name: Top languages
         uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&hide_border=true&layout=compact&langs_count=6&theme=transparent
           path: assets/profile-cards/top-languages.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
       - name: GitHub trophy
         uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c
         with:
