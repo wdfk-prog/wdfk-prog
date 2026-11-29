@@ -43,7 +43,7 @@
 <tr><td>
 
 ### 🏢 Work Experience
-<img align="right" width="88" src="https://th.bing.com/th/id/ODF.9ThaoGJymMsWX-ZfSuAOOQ?w=32&h=32&qlt=90&pcl=fffffa&o=6&pid=1.2" />
+<img align="right" width="32" src="./assets/hec.png" alt="HEC" />
 
   - 工作内容：AGV开发,ROS驱动开发,单片机驱动开发
   - 工作内容：包含电机控制,IO控制,运动控制等Linux业务驱动开发 + 单片机业务驱动开发
@@ -88,8 +88,10 @@
 
 </td></tr>
 
-<tr><td>
+</table>
+
 <!--START_SECTION:waka-->
+
 ![Code Time](https://img.shields.io/badge/Code%20Time-3%2C240%20hrs%2056%20mins-blue?style=flat)
 
 ![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-76%20hrs%205%20mins-blue?style=flat)
@@ -175,11 +177,8 @@ Vue                      1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 
  Last Updated on 01/11/2026 02:49:55 UTC
+
 <!--END_SECTION:waka-->
-
-</td></tr>
-
-</table>
 
 
 <!-- ########################################## 分割 ########################################## -->
@@ -189,27 +188,13 @@ Vue                      1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <!-- github-readme-streak-stats 连续提交代码天数记录 -->
 <img align="left" width="150" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/left.png" />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=wdfk-prog&theme=dark&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=wdfk-prog&theme=light&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wdfk-prog&theme=dark&hide_border=true" />
-</picture>
+<img src="./assets/profile-cards/streak.svg" alt="GitHub contribution streak" />
 <img align="right" width="150"  src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/right.png" />
 
 <!-- metrics 基础资料 -->
 <img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/base.svg" />
 
-<!-- GitHub Activity Graph GitHub 活动图 -->
-<table>
-  <tr>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wdfk-prog&theme=xcode&bg_color=FF000000&hide_border=true" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wdfk-prog&theme=xcode&bg_color=FF000000&color=000000&hide_border=true" />
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=wdfk-prog&theme=xcode&bg_color=FF000000&hide_border=true" />
-      </picture>
-  </tr>
-</table>
+<a href="https://github.com/wdfk-prog#contribution-activity">查看 GitHub 贡献活动</a>
 
 </div>
 
@@ -220,11 +205,11 @@ Vue                      1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
   
 <!-- GitHub 奖杯🏆 -->
-<div><img src="https://github-profile-trophy.vercel.app/?username=wdfk-prog&theme=gruvbox&row=1&column=7&no-frame=true&no-bg=true" /><br/></div>
+<div><img src="./assets/profile-cards/trophy.svg" alt="GitHub profile trophies" /></div>
 
 <!-- GitHub 数据统计 -->
-<img height="137px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=wdfk-prog&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&text_color=000&icon_color=000&bg_color=0,ea6161,ffc64d,fffc4d,52fa5a&theme=graywhite" />
-<img height="137px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=wdfk-prog&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" /><br>
+<img height="137" src="./assets/profile-cards/stats.svg" alt="GitHub statistics" />
+<img height="137" src="./assets/profile-cards/top-languages.svg" alt="GitHub top languages" /><br>
 
 <!-- Wakatime Graph-->
 <table>
@@ -262,9 +247,9 @@ Vue                      1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,c,cpp,twitter,instagram,git" /><br>
 
 <!-- svg -->
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /> 
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>
+<img src="./assets/profile-icons/docker.svg" alt="Docker" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /> 
+<img src="./assets/profile-icons/java.svg" alt="Java" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
+<img src="./assets/profile-icons/nginx.svg" alt="NGINX" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>
 
 <!-- gif -->
 <img height="100" width="100" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/vscode.webp">
@@ -304,15 +289,11 @@ Vue                      1 repo              ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
     <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/repositories.pinned.svg" alt="repositories.pinned" /></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/habits.charts.svg" alt="habits.charts" /></td>
-  </tr>
-  <tr>
     <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/isocalendar.fullyear.svg" alt="isocalendar.fullyear" /></td>
     <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/calendar.full.svg" alt="calendar.full" /></td>
   </tr>
   <tr>
-    <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/activity.svg" alt="activity" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/stackoverflow.svg" alt="stackoverflow" /></td>
+    <td colspan="2"><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/stackoverflow.svg" alt="stackoverflow" /></td>
   </tr>
   <tr>
     <td><img src="https://cdn.jsdelivr.net/gh/wdfk-prog/wdfk-prog/github-metrics/stars.svg" alt="stars" /></td>

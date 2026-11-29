@@ -1,0 +1,94 @@
+name: Generate Profile SVG Cards
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '19 3 * * *'
+
+permissions: {}
+
+concurrency:
+  group: profile-svg-cards
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: GitHub statistics
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&hide_title=true&hide_border=true&show_icons=true&theme=transparent
+          path: assets/profile-cards/stats.svg
+      - name: Top languages
+        uses: soulteary/github-readme-stats-action@f0a641eee0e4e094c9016c1c03f93ed4f98a0fe1 # v1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&hide_border=true&layout=compact&langs_count=6&theme=transparent
+          path: assets/profile-cards/top-languages.svg
+      - name: GitHub trophy
+        uses: ryo-ma/github-profile-trophy@43736b50a82fca73c8df1c81abb40aa03519975c
+        with:
+          username: ${{ github.repository_owner }}
+          output_path: assets/profile-cards/trophy.svg
+          theme: gruvbox
+          token: ${{ github.token }}
+      - name: Contribution streak
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=dark&hide_border=true
+          path: assets/profile-cards/streak.svg
+      - name: Check SVG output
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          for name in ("stats", "top-languages", "trophy", "streak"):
+              path = Path("assets/profile-cards") / f"{name}.svg"
+              svg = ET.parse(path).getroot()
+              content = path.read_text(encoding="utf-8").lower()
+              if svg.tag != "{http://www.w3.org/2000/svg}svg" or any(
+                  message in content for message in ("profile-card-placeholder", "something went wrong", "unexpected error")
+              ):
+                  raise SystemExit(f"Invalid generated card: {path}")
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: profile-cards
+          path: assets/profile-cards/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: profile-cards
+          path: assets/profile-cards
+      - name: Commit generated cards
+        run: |
+          git add -- assets/profile-cards/{stats,top-languages,trophy,streak}.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(profile): refresh SVG cards'
+          git push origin HEAD:refs/heads/main
