@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Nov 30 - [Wi-Fi Direct 真机实践：如何为 GO 选择更合适的信道？](https://blog.csdn.net/qq_39665253/article/details/171648021)
+- Nov 29 - [Wi-Fi Direct 真机实践：如何检测无线信道质量？](https://blog.csdn.net/qq_39665253/article/details/171607602)
+- Nov 29 - [Wi-Fi Direct 真机实践：JOIN 建链耗时优化](https://blog.csdn.net/qq_39665253/article/details/171600007)
 - Nov 29 - [Ruckig 三阶速度轨迹求解：VelocityThirdOrderStep1 最短时间与不可行区间解析](https://blog.csdn.net/qq_39665253/article/details/171599469)
 - Nov 29 - [Wi-Fi Direct 真机实践：GO 不知道 Client MAC，如何通过 WPS PIN 允许设备加入？](https://blog.csdn.net/qq_39665253/article/details/171594651)
-- Nov 28 - [S 型加减速算法解析：从 Jerk 积分到 Ruckig 七阶段轨迹校验](https://blog.csdn.net/qq_39665253/article/details/171554575)
-- Nov 20 - [Linux 共享内存（二）：从 shm_open 到缺页异常，内核如何让两个进程访问同一份数据](https://blog.csdn.net/qq_39665253/article/details/171108457)
-- Nov 20 - [Linux 共享内存（一）：从 Boost.Interprocess 的内存映射到进程状态恢复](https://blog.csdn.net/qq_39665253/article/details/171105389)
 <!-- feed end -->
 
 </td></tr>
