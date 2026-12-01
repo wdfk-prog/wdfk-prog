@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 01 - [Ruckig 三阶速度轨迹求解：VelocityThirdOrderStep2 指定时间与同步轨迹解析](https://blog.csdn.net/qq_39665253/article/details/171722513)
+- Nov 30 - [Wi-Fi Direct 真机实践：STA 与 P2P 共存对通信稳定性的影响](https://blog.csdn.net/qq_39665253/article/details/171650077)
 - Nov 30 - [Wi-Fi Direct 真机实践：如何为 GO 选择更合适的信道？](https://blog.csdn.net/qq_39665253/article/details/171648021)
 - Nov 29 - [Wi-Fi Direct 真机实践：如何检测无线信道质量？](https://blog.csdn.net/qq_39665253/article/details/171607602)
 - Nov 29 - [Wi-Fi Direct 真机实践：JOIN 建链耗时优化](https://blog.csdn.net/qq_39665253/article/details/171600007)
-- Nov 29 - [Ruckig 三阶速度轨迹求解：VelocityThirdOrderStep1 最短时间与不可行区间解析](https://blog.csdn.net/qq_39665253/article/details/171599469)
-- Nov 29 - [Wi-Fi Direct 真机实践：GO 不知道 Client MAC，如何通过 WPS PIN 允许设备加入？](https://blog.csdn.net/qq_39665253/article/details/171594651)
 <!-- feed end -->
 
 </td></tr>
