@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 20 - [ROS 2 插件机制源码解析：pluginlib 与 class_loader](https://blog.csdn.net/qq_39665253/article/details/172791421)
+- Dec 20 - [ROS 2 控制框架启动流程解析](https://blog.csdn.net/qq_39665253/article/details/172791229)
 - Dec 07 - [Ruckig 轨迹采样与状态查询：Trajectory 的阶段定位、积分与位置反查](https://blog.csdn.net/qq_39665253/article/details/171997637)
 - Dec 07 - [Ruckig 多轴相位同步：共线判断与比例轨迹生成](https://blog.csdn.net/qq_39665253/article/details/171994276)
 - Dec 07 - [Ruckig 多轴时间同步：TargetCalculator 调度与 Step2](https://blog.csdn.net/qq_39665253/article/details/171991117)
-- Dec 05 - [Ruckig 三阶位置轨迹：Step2 指定时间求解与候选搜索](https://blog.csdn.net/qq_39665253/article/details/171905398)
-- Dec 04 - [Ruckig 多项式求根：roots.hpp 解析求根与安全 Newton 法](https://blog.csdn.net/qq_39665253/article/details/171866691)
 <!-- feed end -->
 
 </td></tr>
