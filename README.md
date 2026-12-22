@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 21 - [ros2_control 控制器生命周期与资源管理机制](https://blog.csdn.net/qq_39665253/article/details/172840294)
 - Dec 20 - [ROS 2 插件机制源码解析：pluginlib 与 class_loader](https://blog.csdn.net/qq_39665253/article/details/172791421)
 - Dec 20 - [ROS 2 控制框架启动流程解析](https://blog.csdn.net/qq_39665253/article/details/172791229)
 - Dec 07 - [Ruckig 轨迹采样与状态查询：Trajectory 的阶段定位、积分与位置反查](https://blog.csdn.net/qq_39665253/article/details/171997637)
 - Dec 07 - [Ruckig 多轴相位同步：共线判断与比例轨迹生成](https://blog.csdn.net/qq_39665253/article/details/171994276)
-- Dec 07 - [Ruckig 多轴时间同步：TargetCalculator 调度与 Step2](https://blog.csdn.net/qq_39665253/article/details/171991117)
 <!-- feed end -->
 
 </td></tr>
