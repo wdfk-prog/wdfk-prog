@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 24 - [ROS 2 差速底盘控制器源码与运动学分析](https://blog.csdn.net/qq_39665253/article/details/172999523)
 - Dec 23 - [ros2_control 实时控制循环与线程同步机制](https://blog.csdn.net/qq_39665253/article/details/172947644)
 - Dec 22 - [ros2_control 硬件抽象层与驱动插件实现](https://blog.csdn.net/qq_39665253/article/details/172893659)
 - Dec 21 - [ros2_control 控制器生命周期与资源管理机制](https://blog.csdn.net/qq_39665253/article/details/172840294)
 - Dec 20 - [ROS 2 插件机制源码解析：pluginlib 与 class_loader](https://blog.csdn.net/qq_39665253/article/details/172791421)
-- Dec 20 - [ROS 2 控制框架启动流程解析](https://blog.csdn.net/qq_39665253/article/details/172791229)
 <!-- feed end -->
 
 </td></tr>
