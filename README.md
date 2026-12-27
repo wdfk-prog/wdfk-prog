@@ -61,11 +61,11 @@
 <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/astronaut.png" />
 
 <!-- feed start -->
+- Dec 27 - [ROS 2 全向底盘控制器源码与运动学分析：从麦克纳姆轮到通用雅可比矩阵](https://blog.csdn.net/qq_39665253/article/details/173143613)
 - Dec 25 - [realtime_tools 无锁队列源码解析：从 SPSC 到 MPMC](https://blog.csdn.net/qq_39665253/article/details/173053521)
 - Dec 25 - [realtime_tools 实时通信与缓冲机制源码解析](https://blog.csdn.net/qq_39665253/article/details/173052861)
 - Dec 24 - [ROS 2 差速底盘控制器源码与运动学分析](https://blog.csdn.net/qq_39665253/article/details/172999523)
 - Dec 23 - [ros2_control 实时控制循环与线程同步机制](https://blog.csdn.net/qq_39665253/article/details/172947644)
-- Dec 22 - [ros2_control 硬件抽象层与驱动插件实现](https://blog.csdn.net/qq_39665253/article/details/172893659)
 <!-- feed end -->
 
 </td></tr>
